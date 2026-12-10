@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>SmartAnswer AI — чат</title>
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+  <div class="win">
+    <header>
+      <div class="dot">AI</div>
+      <div class="title">SmartAnswer <span>AI</span></div>
+      <button class="icon" id="newChat" title="Новый чат" aria-label="Новый чат">↺</button>
+      <button class="icon" id="minimize" title="Свернуть" aria-label="Свернуть">—</button>
+      <button class="icon" id="close" title="Закрыть" aria-label="Закрыть">✕</button>
+    </header>
+
+    <div class="messages" id="messages">
+      <div class="empty" id="empty">
+        <div class="big">Чем помочь?</div>
+        <div>Напиши вопрос или вставь текст из другого приложения кнопкой «Вставить».</div>
+      </div>
+    </div>
+
+    <form class="composer" id="composer">
+      <button type="button" class="paste" id="paste" title="Вставить из буфера">Вставить</button>
+      <textarea id="input" rows="1" placeholder="Сообщение…" enterkeyhint="send"></textarea>
+      <button type="submit" class="send" id="send" aria-label="Отправить">➤</button>
+    </form>
+  </div>
+  <script src="chat.js"></script>
+</body>
+</html>
